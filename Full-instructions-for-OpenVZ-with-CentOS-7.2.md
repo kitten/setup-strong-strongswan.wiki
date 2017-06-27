@@ -2,6 +2,12 @@ Note:
 
 To make this work on OpenVZ with TUN enabled on buyvm.net servers running CentOS 7.2, I did the following:
 
+1. Do this, I don't know why
+
+       wget http://mirror.nl.leaseweb.net/epel/6/i386/epel-release-6-8.noarch.rpm
+       rpm -ivh ./epel-release-6-8.noarch.rpm
+       yum install xl2tpd
+
  1. Normal curl and setup of this script
  2. `chkconfig vpn-assist on`
  3. Set up IPtables
